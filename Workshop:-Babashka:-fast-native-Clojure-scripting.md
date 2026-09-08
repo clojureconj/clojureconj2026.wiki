@@ -1,3 +1,3 @@
 # Workshop requirements
 
-Please refer to the this repo and its README: https://github.com/babashka/babashka-workshop-spectre
+Please refer to this repo and it's README: https://github.com/babashka/babashka-workshop-spectre
