@@ -1,4 +1,4 @@
-Requirements for the workshop
+# Requirements for the workshop
 
 #### Installed
 - Java JDK 22+
