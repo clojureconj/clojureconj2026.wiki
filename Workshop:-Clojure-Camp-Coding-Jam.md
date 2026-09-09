@@ -1,0 +1,1 @@
+A laptop with Clojure installed and set-up with your favourite editor.
