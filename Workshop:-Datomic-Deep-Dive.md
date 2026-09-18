@@ -1,3 +1,3 @@
-To participate in the **Datomic Deep Dive** workshop, please visit the [@datomic-lab repository](https://github.com/joaomello/datomic-lab) and have its environment running beforehand. All necessary information is available there.
+To participate in the **Datomic Deep Dive** workshop, please visit the [joaomello/datomic-lab](https://github.com/joaomello/datomic-lab) repository and have its environment running beforehand. All necessary information is available there.
 
 Feel free to reach out to **@mello** anytime on [Clojure/conj Discord](https://discord.gg/rXH8ydV32) or [Clojurians Slack](https://clojurians.slack.com/team/U02NTAZ251R).
