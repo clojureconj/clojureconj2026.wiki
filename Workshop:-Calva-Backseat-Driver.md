@@ -9,10 +9,10 @@ Installed:
 * [Node.js](https://nodejs.org/)
 * [Calva](https://calva.io/)
 * [Calva Backseat Driver](https://github.com/BetterThanTomorrow/calva-backseat-driver)
-
-The slides system (and my styling) wants this:
-
 * [Joyride](https://github.com/BetterThanTomorrow/joyride)
+
+You will be running the same slides as I do and this system (and my styling) wants this:
+
 * [Markdown Preview Mermaid Support](https://github.com/mjbvz/vscode-markdown-mermaid)
 * Dark mode theme activated
 
