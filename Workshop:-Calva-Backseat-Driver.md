@@ -1,3 +1,5 @@
+The workshop main repo: https://github.com/PEZ/backseat-driver-workshop
+
 Requirements for the workshop:
 
 Installed:
