@@ -9,9 +9,9 @@ Installed:
 * [Java](https://www.java.com/)
 * [Clojure CLI](https://clojure.org/)
 * [Node.js](https://nodejs.org/)
-* [Calva](https://calva.io/)
-* [Calva Backseat Driver](https://github.com/BetterThanTomorrow/calva-backseat-driver)
-* [Joyride](https://github.com/BetterThanTomorrow/joyride)
+* [Calva](https://calva.io/) (Latest)
+* [Calva Backseat Driver](https://github.com/BetterThanTomorrow/calva-backseat-driver) (Latest)
+* [Joyride](https://github.com/BetterThanTomorrow/joyride) (Latest)
 
 You will be running the same slides as I do and this system (and my styling) wants this:
 
