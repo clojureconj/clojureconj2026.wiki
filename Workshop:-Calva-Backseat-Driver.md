@@ -15,7 +15,6 @@ Installed:
 
 You will be running the same slides as I do and this system (and my styling) wants this:
 
-* [Markdown Preview Mermaid Support](https://github.com/mjbvz/vscode-markdown-mermaid)
 * Dark mode theme activated
 
 An active AI subscription: Copilot and Cursor integrate most seamlessly, but any non-cloud agents will also work fine.
